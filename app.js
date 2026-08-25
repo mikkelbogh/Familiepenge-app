@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const fmt=n=>`${Math.round(Number(n||0))} kr.`;
 const today=()=>new Date().toISOString().slice(0,10);
-const cfg=()=>({url:localStorage.getItem('fp_supabase_url')||'',key:localStorage.getItem('fp_supabase_key')||''});
+const cfg=()=>({url:'https://ctvidfkxmuahjgmrjzgp.supabase.co',key:'sb_publishable__hxYrIxd53xeR3oUWXKOWA_jtJnml8O'});
 let sb=null, session=null, profile=null, tasks=[], children=[], activeTask=null;
 
 function show(id){['setupView','loginView','homeView'].forEach(x=>$(x).classList.add('hidden'));$(id).classList.remove('hidden')}
